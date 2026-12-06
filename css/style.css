@@ -838,6 +838,21 @@ img { display: block; width: 100%; height: auto; }
   font-size: 20px;
   font-weight: 600;
   letter-spacing: -0.015em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: var(--accent);
+  transition: transform 0.3s var(--ease-out-expo);
+}
+
+.social-card:hover .social-icon {
+  transform: scale(1.12);
 }
 
 /* Footer */
