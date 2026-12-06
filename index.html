@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ilham — Visual Designer &amp; Brand Portfolio</title>
+  <meta name="description" content="Visual designer specializing in brand identity, social media campaigns, print, and digital experiences." />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand-group">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <a href="#top" class="brand-name">Ilham</a>
+      <span class="brand-role">Visual Designer</span>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#work" data-nav="work">01 Work</a>
+      <a href="#showcase" data-nav="showcase">02 Showcase</a>
+      <a href="#about" data-nav="about">03 About</a>
+      <a href="#contact" data-nav="contact">04 Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Switch Light / Dark theme">
+        <span id="themeIcon">☀</span>
+      </button>
+      <button type="button" class="menu-btn" id="openMenuBtn" aria-expanded="false" aria-controls="menuOverlay">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <div class="menu-top">
+      <span>Ilham — Visual Designer</span>
+      <button type="button" class="menu-close" id="closeMenuBtn">Close [ESC]</button>
+    </div>
+    <nav class="menu-links" aria-label="Menu navigation">
+      <a href="#work" class="menu-link"><span class="num">01</span>Selected Work</a>
+      <a href="./projects/kopi-mata-hati.html" class="menu-link"><span class="num">02</span>Kopi Mata Hati</a>
+      <a href="./projects/merah-putih-barbershop.html" class="menu-link"><span class="num">03</span>Merah Putih Barbershop</a>
+      <a href="#showcase" class="menu-link"><span class="num">04</span>Visual Showcase</a>
+      <a href="#about" class="menu-link"><span class="num">05</span>About &amp; Contact</a>
+    </nav>
+    <div class="menu-footer">
+      <span>Available for freelance &amp; collaborations</span>
+      <span>hello@ilhamdesign.com</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-badge">Portfolio · 2026</span>
+          <span>Brand Identity · Social Campaigns · Print &amp; Digital</span>
+        </div>
+
+        <div class="hero-title-wrap">
+          <h1 class="hero-title">Design with clear<br />intent &amp; character.</h1>
+        </div>
+
+        <div class="hero-copy-grid">
+          <p class="hero-lead">
+            Crafting cohesive brand identities, social media campaigns, and visual systems that help local and modern businesses stand out.
+          </p>
+          <p class="hero-sub">
+            From café menus and merchandise to bold barbershop campaigns—every layout is built with clarity, rhythm, and attention to detail.
+          </p>
+        </div>
+
+        <div class="hero-cta-row">
+          <a href="#work" class="pill-cta primary">Explore Selected Work &darr;</a>
+          <a href="#contact" class="pill-cta">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" data-chapter="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-num">01 / SELECTED WORK</span>
+            <h2 class="section-title">Featured Case Studies</h2>
+          </div>
+          <span class="section-sub">02 Projects</span>
+        </div>
+
+        <div class="projects-grid">
+          <a href="./projects/kopi-mata-hati.html" class="project-card reveal">
+            <div class="project-thumb">
+              <img src="./assets/images/projects/matahati-cover.jpg" alt="Kopi Mata Hati — Social Media, Menu & Brand Visuals" loading="eager" />
+              <span class="project-index-pill">01 · Case Study</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-title">Kopi Mata Hati</span>
+              <span class="project-info">Social Media, Menu &amp; Merch</span>
+            </div>
+            <p class="project-desc">
+              Cohesive Instagram feed, promotional campaigns, printed menu system, and branded merchandise for Kopi Mata Hati.
+            </p>
+          </a>
+
+          <a href="./projects/merah-putih-barbershop.html" class="project-card reveal reveal-delay-1">
+            <div class="project-thumb">
+              <img src="./assets/images/projects/merah-putih-campaign.jpg" alt="Merah Putih Barbershop — Campaign & Social Design" loading="eager" />
+              <span class="project-index-pill">02 · Case Study</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-title">Merah Putih Barbershop</span>
+              <span class="project-info">Campaign &amp; Social Media</span>
+            </div>
+            <p class="project-desc">
+              Bold crimson-toned Instagram story and reservation campaign series crafted for Merah Putih Barbershop.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="showcase" data-chapter="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-num">02 / VISUAL GALLERY</span>
+            <h2 class="section-title">Deliverables &amp; Highlights</h2>
+          </div>
+          <span class="section-sub">Click any image to inspect</span>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="media-frame reveal" data-lightbox-src="./assets/images/projects/matahati-cover.jpg" data-caption="Kopi Mata Hati — Instagram Grid & Story Launch">
+            <img src="./assets/images/projects/matahati-cover.jpg" alt="Kopi Mata Hati Instagram Grid and Story" loading="lazy" />
+            <span class="media-overlay-pill">Expand &nearr;</span>
+          </div>
+
+          <div class="media-frame reveal reveal-delay-1" data-lightbox-src="./assets/images/projects/matahati-campaign.jpg" data-caption="Kopi Mata Hati — Product Launch & Weekend Stories">
+            <img src="./assets/images/projects/matahati-campaign.jpg" alt="Kopi Mata Hati Product Launch and Weekend Stories" loading="lazy" />
+            <span class="media-overlay-pill">Expand &nearr;</span>
+          </div>
+
+          <div class="media-frame reveal" data-lightbox-src="./assets/images/projects/matahati-merch.jpg" data-caption="Kopi Mata Hati — Menu Design, Apparel & Promo Banners">
+            <img src="./assets/images/projects/matahati-merch.jpg" alt="Kopi Mata Hati Menu Design and Merchandise" loading="lazy" />
+            <span class="media-overlay-pill">Expand &nearr;</span>
+          </div>
+
+          <div class="media-frame reveal reveal-delay-1" data-lightbox-src="./assets/images/projects/merah-putih-campaign.jpg" data-caption="Merah Putih Barbershop — Reservation & Guarantee Stories">
+            <img src="./assets/images/projects/merah-putih-campaign.jpg" alt="Merah Putih Barbershop Social Campaign" loading="lazy" />
+            <span class="media-overlay-pill">Expand &nearr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="about" data-chapter="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <span class="section-num">03 / ABOUT &amp; CAPABILITIES</span>
+            <h2 class="about-title">
+              Bringing brands, campaigns, and visual stories together.
+            </h2>
+            <p class="about-copy">
+              I’m a visual designer focused on creating clear, memorable brand experiences across social media, print collateral, packaging, and digital interfaces. Every project starts with understanding the audience and turning ideas into clean, effective visuals.
+            </p>
+          </div>
+
+          <div class="services-list reveal reveal-delay-1">
+            <div class="service-row">
+              <span>Brand Identity &amp; Visual Systems</span>
+              <span class="num">01</span>
+            </div>
+            <div class="service-row">
+              <span>Social Media &amp; Campaign Design</span>
+              <span class="num">02</span>
+            </div>
+            <div class="service-row">
+              <span>Menu, Print &amp; Merchandise</span>
+              <span class="num">03</span>
+            </div>
+            <div class="service-row">
+              <span>Art Direction &amp; Layout</span>
+              <span class="num">04</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" data-chapter="contact">
+    <div class="container">
+      <div class="footer-top reveal">
+        <div class="email-wrap">
+          <a href="mailto:hello@ilhamdesign.com" class="footer-email">hello@ilhamdesign.com</a>
+          <button type="button" class="copy-btn" id="copyEmailBtn" data-email="hello@ilhamdesign.com">Copy Email</button>
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram &nearr;</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+          <a href="https://behance.net" target="_blank" rel="noopener">Behance &nearr;</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ilham — Visual Designer</span>
+        <span>Built for GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <div class="lightbox-top">
+      <span id="lightboxCounter">01 / 04</span>
+      <button type="button" class="lightbox-close" id="lightboxClose">Close [ESC]</button>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage"></div>
+    <div class="lightbox-bottom">
+      <span id="lightboxCaption"></span>
+      <div class="lightbox-nav">
+        <button type="button" id="lightboxPrev">&larr; Prev</button>
+        <button type="button" id="lightboxNext">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
