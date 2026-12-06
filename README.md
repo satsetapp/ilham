@@ -5,10 +5,12 @@ Website portofolio modern, simpel, elegan, dan responsif (mobile, tablet, deskto
 ## Struktur Folder
 
 ```text
-├── index.html                        # Halaman utama portofolio
+├── index.html                        # Halaman utama portofolio (URL: /)
 ├── projects/
-│   ├── kopi-mata-hati.html           # Studi kasus Kopi Mata Hati
-│   └── merah-putih-barbershop.html   # Studi kasus Merah Putih Barbershop
+│   ├── kopi-mata-hati/
+│   │   └── index.html                # Studi kasus Kopi Mata Hati (URL: /projects/kopi-mata-hati/)
+│   └── merah-putih-barbershop/
+│       └── index.html                # Studi kasus Merah Putih (URL: /projects/merah-putih-barbershop/)
 ├── css/
 │   └── style.css                     # Stylesheet utama (warna, layout, animasi)
 ├── js/

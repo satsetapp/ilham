@@ -77,20 +77,21 @@ if (openBtn && closeBtn && overlay) {
   });
 }
 
-// 6. Copy Email Button
-const copyBtn = document.getElementById('copyEmailBtn');
-if (copyBtn) {
-  copyBtn.addEventListener('click', async () => {
-    const email = copyBtn.getAttribute('data-email') || 'hello@ilhamdesign.com';
+// 6. Copy Buttons (Email / WhatsApp)
+document.querySelectorAll('[data-copy]').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    const text = btn.getAttribute('data-copy');
+    const original = btn.textContent;
+    if (!text) return;
     try {
-      await navigator.clipboard.writeText(email);
-      copyBtn.textContent = 'Copied!';
-      setTimeout(() => (copyBtn.textContent = 'Copy Email'), 1800);
+      await navigator.clipboard.writeText(text);
+      btn.textContent = 'Copied!';
+      setTimeout(() => (btn.textContent = original), 1800);
     } catch {
-      copyBtn.textContent = email;
+      btn.textContent = text;
     }
   });
-}
+});
 
 // 7. Interactive Lightbox Gallery
 const lightbox = document.getElementById('lightbox');
